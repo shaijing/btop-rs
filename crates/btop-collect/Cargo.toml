@@ -1,0 +1,15 @@
+[package]
+name = "btop-collect"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+btop-core = { path = "../btop-core" }
+sysinfo = { workspace = true }
+nix = { workspace = true }
+tracing = { workspace = true }
+
+[target.'cfg(all(target_os = "linux", target_arch = "x86_64"))'.dependencies]
+nvml-wrapper = "0.10"
+libloading = "0.8"

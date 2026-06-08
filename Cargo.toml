@@ -1,0 +1,34 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/btop-core",
+    "crates/btop-collect",
+    "crates/btop-ui",
+    "crates/btop-input",
+    "crates/btop-app",
+]
+
+[workspace.dependencies]
+tokio = { version = "1", features = ["full"] }
+ratatui = "0.29"
+crossterm = "0.28"
+serde = { version = "1", features = ["derive"] }
+toml = "0.8"
+thiserror = "2"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+tracing-appender = "0.2"
+clap = { version = "4", features = ["derive"] }
+dirs = "6"
+unicode-width = "0.2"
+chrono = { version = "0.4", features = ["serde"] }
+humantime = "2"
+bytesize = { version = "1", features = ["serde"] }
+sysinfo = "0.33"
+nix = { version = "0.29", features = ["signal", "process", "fs", "ioctl"] }
+
+[workspace.package]
+version = "2.0.0"
+edition = "2024"
+license = "Apache-2.0"
+repository = "https://github.com/xxx/btop-rs"

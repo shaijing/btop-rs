@@ -1,0 +1,19 @@
+[package]
+name = "btop"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "btop"
+path = "src/main.rs"
+
+[dependencies]
+btop-core = { path = "../btop-core" }
+btop-collect = { path = "../btop-collect" }
+btop-ui = { path = "../btop-ui" }
+btop-input = { path = "../btop-input" }
+clap = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+tracing-appender = { workspace = true }

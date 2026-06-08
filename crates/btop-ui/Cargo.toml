@@ -1,0 +1,16 @@
+[package]
+name = "btop-ui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+btop-core = { path = "../btop-core" }
+btop-input = { path = "../btop-input" }
+ratatui = { workspace = true }
+crossterm = { workspace = true }
+tokio = { workspace = true }
+tracing = { workspace = true }
+dirs = { workspace = true }
+chrono = { workspace = true }
+toml = { workspace = true }

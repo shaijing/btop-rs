@@ -1,0 +1,10 @@
+[package]
+name = "btop-input"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+btop-core = { path = "../btop-core" }
+crossterm = { workspace = true }
+ratatui = { workspace = true }
